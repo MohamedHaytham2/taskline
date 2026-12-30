@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taskline — a board that refuses work you cannot start</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span><span>Taskline</span></div>
+  <p class="tag" data-en="Drag a card. If something has to happen first, the board says so instead of letting you pretend." data-ar="اسحب الكارت. لو فيه حاجة لازم تتعمل الأول، اللوحة هتقولك بدل ما تسيبك تتوهم.">Drag a card. If something has to happen first, the board says so.</p>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" class="on">EN</button>
+    <button type="button" data-lang="ar">ع</button>
+  </div>
+</header>
+
+<main>
+  <aside class="rail">
+    <h2 data-en="Ready now" data-ar="جاهز دلوقتي">Ready now</h2>
+    <ul class="ready" id="ready"></ul>
+    <div class="stats">
+      <div><b id="left">—</b><span data-en="minutes of work left" data-ar="دقيقة شغل متبقية">minutes of work left</span></div>
+      <div><b id="chain">—</b><span data-en="longest chain, minutes" data-ar="أطول سلسلة، بالدقايق">longest chain, minutes</span></div>
+      <div><b id="prog">—</b><span data-en="done" data-ar="خلص">done</span></div>
+    </div>
+    <button type="button" class="ghost" id="shuffle" data-en="New board" data-ar="لوحة جديدة">New board</button>
+  </aside>
+
+  <section class="board" id="board">
+    <div class="lane" data-lane="now">
+      <header><h3 data-en="Now" data-ar="دلوقتي">Now</h3><span class="count" id="c-now">0</span></header>
+      <div class="drop" id="d-now"></div>
+    </div>
+    <div class="lane" data-lane="next">
+      <header><h3 data-en="Next" data-ar="بعد كده">Next</h3><span class="count" id="c-next">0</span></header>
+      <div class="drop" id="d-next"></div>
+    </div>
+    <div class="lane" data-lane="later">
+      <header><h3 data-en="Later" data-ar="بعدين">Later</h3><span class="count" id="c-later">0</span></header>
+      <div class="drop" id="d-later"></div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
