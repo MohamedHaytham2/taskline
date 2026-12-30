@@ -1,0 +1,12 @@
+{
+  "boards": 200,
+  "tasks_per_board": 25,
+  "order_violations_scheduler": 0,
+  "order_violations_sorted_by_size": 3263,
+  "boards_where_size_order_breaks_a_dependency": 200,
+  "boards_with_a_cycle": 0,
+  "mean_order_ms": 0.045,
+  "p95_order_ms": 0.054,
+  "mean_ready_ms": 0.009,
+  "longest_chain_minutes": 525
+}
